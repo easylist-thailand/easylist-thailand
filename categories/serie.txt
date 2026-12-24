@@ -10,3 +10,9 @@ hereseries.com###ads_fox_bottom
 hereseries.com##.code-block-2.code-block
 newseries-hd.com##.popup.adt
 newseries-hd.com##div.adcen:nth-of-type(6)
+
+! wow-drama.com
+wow-drama.com###adsBox, .ads-bokplayer, .list-ads, .list-bbr
+wow-drama.com##a[href*="cutt.ly/" i]
+wow-drama.com##a[href*="world88.fun" i], a[href*="blm808.net" i], a[href*="sexypg89mkt.com" i], a[href*="xn--365-1kl1e3c8a5a9q.fan" i], a[href*="แทงหวย365.fan"], a[href*="ricco289.ctmx.pro" i], a[href*="888paruay.com" i], a[href*="happylukepromos.com" i], a[href*="88livecasinohouse.com" i], a[href*="miracle55-th.com" i], a[href*="befunprize678.com" i], a[href*="x-venus.one" i], a[href*="ufaplay63bapp.com" i], a[href*="123vega.art" i], a[href*="ufabetbnb.info" i], a[href*="app-heng24hr.com" i], a[href*="reddragonbrewery.com" i], a[href*="ufayes5.com" i], a[href*="midwestbigdatahub.org" i], a[href*="bestmswprograms.com" i]
+wow-drama.com##img[title*="สล็อต"], img[title*="แทงบอล"], img[title*="บาคาร่า"], img[title*="หวย"], img[title*="sbobet" i], img[title*="sbogool" i], img[title*="ufa" i], img[title*="baccarat" i], img[title*="fun88" i], img[title*="sexygame" i], img[title*="sexypg" i], img[title*="pgz999" i], img[title*="ssgame" i], img[title*="lockdown168" i], img[title*="mcm168" i], img[title*="mcm998" i], img[title*="bkslot" i], img[title*="tkslot" i], img[title*="kd777" i], img[title*="world88" i], img[title*="betluckmak" i], img[title*="lot888" i], img[title*="ricco289" i], img[title*="888paruay" i], img[title*="amb88" i], img[title*="happyluke" i], img[title*="88livecasinohouse" i], img[title*="miracle55" i], img[title*="x-venus" i], img[title*="wy88" i], img[title*="123vega" i], img[title*="the88" i], img[title*="heng24hr" i], img[title*="me356" i], img[title*="we356" i], img[title*="huaythong" i]
