@@ -205,9 +205,9 @@ www.niceoppai.net##.widget_text.top_page
 www.niceoppai.net###text-9 > .con > .textwidget > [href]
 www.niceoppai.net###sct_top_banner > .textwidget
 www.niceoppai.net##.mng_rdr.wpm_pag > center
-niceoppai.net###text-2, #text-6, .rads
-niceoppai.net##a[href*="ibit.ly/"], a[href*="8xbet"], a[href*="baccarat"], a[href*="huaylike"]
-niceoppai.net##img[alt="8xbet"], img[alt="บาคาร่า"]
+niceoppai.net###text-2, #text-6, .rads, #stage > center
+niceoppai.net##a[href*="ibit.ly/" i], a[href*="cutt.ly/" i], a[href*="8xbet" i], a[href*="baccarat" i], a[href*="huaylike" i]
+niceoppai.net##img[alt*="8xbet" i], img[alt*="บาคาร่า"]
 
 ! animeruka.com
 animeruka.com##div#ad-group-a
