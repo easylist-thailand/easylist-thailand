@@ -10,3 +10,7 @@ hereseries.com###ads_fox_bottom
 hereseries.com##.code-block-2.code-block
 newseries-hd.com##.popup.adt
 newseries-hd.com##div.adcen:nth-of-type(6)
+
+! rongyok.com
+rongyok.com###notification-popup, #client-environment-warning, div[id^="content-modal-overlay-"]
+rongyok.com##a[href*="vt.tiktok.com/" i], a[href*="s.lazada.co.th/" i], a[href*="s.shopee.co.th/" i]
