@@ -215,3 +215,9 @@ animeruka.com##div#box-footer-fix
 animeruka.com##div#box-side-l
 animeruka.com##div#box-side-r
 animeruka.com##img.animeruka-banner
+
+! go-mangax.com
+go-mangax.com###sticky-bottom, #sticky-bottom2, #sticky-bottom3, .floating_content, .mobile-float-left, .mobile-float-right, .okam-top, .okam-tall, .center_gomanga, .center_gomangafixsize, .center_gomangasolo, .center_gomangaza
+go-mangax.com##a[href*="cutt.ly/" i], a[href*="t.ly/" i], a[href*="tinyurl.com/" i], a[href*="bitt.to/" i], a[href*="mssz.me/" i]
+go-mangax.com##a[href*="goldenbrownbakery.com" i], a[href*="sexypg89mkt.com" i], a[href*="historybyzim.com" i], a[href*="lottovipgo.com" i], a[href*="f8vipchampion3.com" i], a[href*="multeeshop.com" i], a[href*="x-venus.one" i], a[href*="popza24z.art" i], a[href*="ufayes5.com" i], a[href*="slow289.com" i], a[href*="loveyou89.me" i], a[href*="loveyou88.me" i], a[href*="funky99.biz" i], a[href*="miracle55-th.com" i], a[href*="xn--365-1kl1e3c8a5a9q.fan" i], a[href*="888paruay.com" i], a[href*="xn--88-uqim2g1b2g4h.com" i]
+go-mangax.com##img[alt*="สล็อต"], img[alt*="แทงบอล"], img[alt*="หวยออนไลน์"], img[alt*="มั่นคง"], img[alt*="sexygame" i], img[alt*="mahagame" i], img[alt*="ufabet" i], img[alt*="ufaf16" i], img[alt*="ufayes" i], img[alt*="ufazeed" i], img[alt*="pgk44" i], img[alt*="pgw44" i], img[alt*="sexypg89" i], img[alt*="ballku" i], img[alt*="bfk168" i], img[alt*="pigspin" i], img[alt*="116lotto" i], img[alt*="huay900" i], img[alt*="qq188" i], img[alt*="fun88" i], img[alt*="x-venus" i], img[alt*="popza24" i], img[alt*="slow289" i], img[alt*="ubet89" i], img[alt*="88fed" i], img[alt*="funky99" i], img[alt*="miracle55" i], img[alt*="jin888" i], img[alt*="888paruay" i], img[alt*="boston777" i], img[alt*="lotto432" i], img[alt*="brazil999" i]
