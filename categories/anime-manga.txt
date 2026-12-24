@@ -185,9 +185,9 @@ anime-waku.com##img.animekimi-banner, img[alt="Advertisement"]
 
 ! dark-manga.com
 dark-manga.com###sticky-bottom, #sticky-bottom2, #sticky-bottom3, .floating_content, .mobile-float-left, .mobile-float-right, .okam-top, .okam-tall
-dark-manga.com##a[href*="ibit.ly/"], a[href*="rebrand.ly/"], a[href*="t.ly/"], a[href*="cutt.ly/"], a[href*="tinyurl.com/"], a[href*="cutly.ink/"], a[href*="s.gy/"]
-dark-manga.com##a[href*="kamo99"], a[href*="lesliecheung.cc"], a[href*="mimerswell.com"], a[href*="theanalyticon.com"], a[href*="usefulpcguide.com"], a[href*="lottovipp.com"], a[href*="mabelsbbq.com"], a[href*="rinasnorthend.com"]
-dark-manga.com##img[alt*="สล็อต"], img[alt*="แทงบอล"], img[alt*="แทงมวย"], img[alt*="มั่นคง"], img[alt*="huay"], img[alt*="sagame"], img[alt*="ufabomb"], img[alt*="vip168"]
+dark-manga.com##a[href*="ibit.ly/" i], a[href*="rebrand.ly/" i], a[href*="t.ly/" i], a[href*="cutt.ly/" i], a[href*="tinyurl.com/" i], a[href*="cutly.ink/" i], a[href*="s.gy/" i]
+dark-manga.com##a[href*="kamo99" i], a[href*="lesliecheung.cc" i], a[href*="mimerswell.com" i], a[href*="theanalyticon.com" i], a[href*="usefulpcguide.com" i], a[href*="lottovipp.com" i], a[href*="mabelsbbq.com" i], a[href*="rinasnorthend.com" i], a[href*="swflfootball.net" i], a[href*="phet168.top" i], a[href*="lottovipgo.com" i], a[href*="xn--88-uqim2g1b2g4h.cc" i], a[href*="slow289.com" i], a[href*="befunplay567.com" i], a[href*="funky99.biz" i], a[href*="multeeshop.com" i], a[href*="almasarfootball.com" i], a[href*="888paruay.com" i], a[href*="miracle55-th.com" i], a[href*="xn--365-1kl1e3c8a5a9q.fan" i]
+dark-manga.com##img[alt*="สล็อต"], img[alt*="แทงบอล"], img[alt*="แทงมวย"], img[alt*="มั่นคง"], img[alt*="huay" i], img[alt*="sagame" i], img[alt*="ufabomb" i], img[alt*="vip168" i], img[alt*="sexygame" i], img[alt*="mahagame" i], img[alt*="panama888" i], img[alt*="juad88" i], img[alt*="pgk44" i], img[alt*="pgw44" i], img[alt*="qq101" i], img[alt*="phet-168" i], img[alt*="slow290" i], img[alt*="fun88" i], img[alt*="funky99" i], img[alt*="jin888" i], img[alt*="888paruay" i], img[alt*="miracle55" i], img[alt*="chok168" i], img[alt*="sbogool" i], img[alt*="slotgame" i], img[alt*="hydra888" i]
 
 ! speed-manga.net
 speed-manga.net##a[href*="Cutt.ly/"], a[href*="cutt.ly/"], a[href*="ibit.ly/"], a[href*="t.ly/"], a[href*="t.me/"]
