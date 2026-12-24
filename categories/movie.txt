@@ -237,3 +237,10 @@ hd432.com##.side-banner
 24hd.media##.elementor-widget-image:has(a[href^="http"])
 24hd.media##.elementor-widget-image:has(img[src*="727200.jpg.webp"])
 24hd.media##.elementor-widget-image:has(img.wp-image-126857)
+
+! 24-hdr.com
+24-hdr.com##aside.ad, div.adhl, div.adcen, div.adl
+24-hdr.com##a[href*="t.ly/" i], a[href*="cutt.ly/" i], a[href*="rebrand.ly/" i]
+24-hdr.com##a[href*="london45.cc" i], a[href*="ufasexygamemkt.com" i], a[href*="bulldog89.cc" i], a[href*="sexygame992mkt.com" i], a[href*="mammoth88.cc" i], a[href*="texas24.cc" i], a[href*="ufafox88.dev" i], a[href*="crypto88.win" i], a[href*="pgjoker69mkt.com" i], a[href*="redkong89.cc" i], a[href*="ufazabaff.net" i], a[href*="mars95.cc" i]
+24-hdr.com##img[alt*="ufasexygame" i], img[alt*="ufabet" i], img[alt*="pgslot" i], img[alt*="huay" i], img[alt*="sagame" i], img[alt*="sbobet" i], img[alt*="sexygame" i], img[alt*="lotto" i], img[alt*="jili" i], img[alt*="bng55" i], img[alt*="macua69" i], img[alt*="789lady" i], img[alt*="sexy-baccarat" i]
+||24-hdr.com/link_to.php?url=*
