@@ -237,3 +237,10 @@ hd432.com##.side-banner
 24hd.media##.elementor-widget-image:has(a[href^="http"])
 24hd.media##.elementor-widget-image:has(img[src*="727200.jpg.webp"])
 24hd.media##.elementor-widget-image:has(img.wp-image-126857)
+
+! 9-nung.com
+||9-nung.com/wp-content/plugins/ads-vip/
+9-nung.com###pm-dessert, .vipx-grid, .vipx--g-a, .vipx--g-b, .vipx--g-c, .vipx--g-d, .vipx--g-e
+9-nung.com##a[href*="cutt.ly/" i], a[href*="ibit.ly/" i]
+9-nung.com##a[href*="888paruay.com" i], a[href*="x-venus.one" i], a[href*="ck88.asia" i], a[href*="gx356s.win" i], a[href*="xn--365-1kl1e3c8a5a9q.fan" i]
+9-nung.com##img[alt*="สล็อต"], img[alt*="แทงบอล"], img[alt*="บาคาร่า"], img[alt*="คาสิโน"], img[alt*="หวย"], img[alt*="888paruay" i], img[alt*="x-venus" i], img[alt*="the88" i], img[alt*="wy88" i], img[alt*="ck88" i], img[alt*="gx356" i], img[alt*="game666" i], img[alt*="rb7" i], img[alt*="vip168sa" i]
