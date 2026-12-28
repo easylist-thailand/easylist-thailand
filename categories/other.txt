@@ -12,6 +12,10 @@ sistacafe.com##.popup
 thailandbestbeauty.com###cboxOverlay
 thailandbestbeauty.com###divAdLeft
 thailandbestbeauty.com###divAdRight
+! imgbb.ws
+imgbb.ws###image_image-viewer_top, #image_after_image-viewer, .ad-banner
+imgbb.ws##a[href*="55xo.fan" i]
+
 ||iwilldoforking.com/coverpage.js$script,third-party
 ||marketingoops.com/*/itro-popup/*
 ||marketingoops.com/popup-ad*
