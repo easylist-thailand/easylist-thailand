@@ -107,3 +107,14 @@ ok-hd.com##.pppx
 
 ! https://xn--88-lqix0ea5a7kua2b8lc3gd.com
 xn--88-lqix0ea5a7kua2b8lc3gd.com##.rdads-zone
+
+! https://leakgallery.com
+||tsyndicate.com^$domain=leakgallery.com
+||tixityrabovuro.com^$domain=leakgallery.com
+||magsrv.com^$domain=leakgallery.com
+||zqjgvgf.click^$domain=leakgallery.com
+||clickcandy2.com^$domain=leakgallery.com
+||greentrafsa.com^$domain=leakgallery.com
+leakgallery.com##app-page-lead, app-bottom-strip, app-media-strip, #ts-main-banner-wrapper, .ts-interstitial, .ts-im-container
+leakgallery.com##a.livecams-header, a.nav-feature.nopop, a.undressai.nopop, ul.popular-right.add-ul > li:has(> a.nopop)
+leakgallery.com##a[href*="aiformnode.com" i], a[href*="clickcandy2.com" i], a[href*="fapify.com" i], a[href*="greentrafsa.com" i], a[href*="hashcounts.com" i], a[href*="mbvlmb.com" i], a[href*="myfantasia.online" i], a[href*="nudely.fit" i], a[href*="pickmypage.com" i], a[href*="playbox.com" i], a[href*="playbun.com" i], a[href*="playflux.ai" i], a[href*="telescope.me" i], a[href*="xundress.com" i]
