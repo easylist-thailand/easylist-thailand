@@ -10,3 +10,9 @@ hereseries.com###ads_fox_bottom
 hereseries.com##.code-block-2.code-block
 newseries-hd.com##.popup.adt
 newseries-hd.com##div.adcen:nth-of-type(6)
+
+! seriesdays.com
+seriesdays.com##.ais-banners, .ais-fb, .ais-sb, .ais-ovl, .ais-pre, .banner-row--above_player, .banner-row--below_player
+seriesdays.com##a[href*="cutt.ly/" i], a[href*="t.ly/" i]
+seriesdays.com##a[href*="888paruay.com" i], a[href*="huayplus123.com" i], a[href*="happylukepromos.com" i], a[href*="slow289.com" i], a[href*="xn--365-1kl1e3c8a5a9q.fan" i], a[href*="gtw-online.com" i], a[href*="ufadark5.com" i], a[href*="ufaplay63bapp.com" i], a[href*="miracle55v1.net" i], a[href*="x-venus.one" i], a[href*="newtanbet.one" i]
+seriesdays.com##img[alt*="hydra888" i], img[alt*="1xgoal" i], img[alt*="x-venus" i], img[alt*="newtan" i], img[alt*="banner365" i]
