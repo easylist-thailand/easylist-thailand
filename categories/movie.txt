@@ -209,8 +209,14 @@ nung2-hdd.com##div[class^="rIdV-"]
 ||24-hda.com/link_to.php?url=*
 24-hda.com##div.ab1:has(img[src*="13969.gif"])
 
-! 037hddmovies.com
-037hddmovies.com##[id^="ads-"]
+! 037hddmovies.com / 037-hddmovies.com
+||037-hddmovies.com/wp-content/uploads/c037m/
+||037-hddmovies.com/wp-content/themes/037hddmovie/assets/placements.
+037hddmovies.com,037-hddmovies.com##[id^="ads-"], .c037-placement, .c037-panel, .floating-ad, .extra-ad, .preroll
+037hddmovies.com,037-hddmovies.com##a[aria-label="โฆษณา"], a[rel~="sponsored"]
+037hddmovies.com,037-hddmovies.com##img[src*="image.cdend.com/" i]
+037hddmovies.com,037-hddmovies.com##a[href*="t.ly/" i], a[href*="cutt.ly/" i], a[href*="tinyurl.com/" i], a[href*="citly.me/" i], a[href*="t.me/" i]
+037hddmovies.com,037-hddmovies.com##a[href*="redkong89.cc" i], a[href*="london45.cc" i], a[href*="mammoth88.cc" i], a[href*="ufafox88.dev" i], a[href*="c301.cc" i], a[href*="df-play.com" i], a[href*="honghao45.cc" i], a[href*="xn--365-1kl1e3c8a5a9q.fan" i], a[href*="888paruay.com" i], a[href*="huaylike7.com" i], a[href*="ufazabaff.net" i], a[href*="sexygame992.net" i]
 
 ! 2499hdonline.com
 2499hdonline.com##.ad-mobile-stack
