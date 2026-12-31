@@ -1,7 +1,9 @@
 ! Malicious Site
 ||happylukebet.com
 ||silkspan.com
+||talentnetworks.in^
 ||thai-iphone.com
+||ytip.org^
 
 ! Fake Pantip IPs/websites
 46.8.158.80
