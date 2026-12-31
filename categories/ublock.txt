@@ -144,3 +144,4 @@ subthai.tv##+js(nano-sib, กดเพื่อดูหนัง, *)
 ||ffpce.com^$all
 ||nresystems.com^$all
 ||viieuvkf.com^$all
+||guptahospitals.in^$all
