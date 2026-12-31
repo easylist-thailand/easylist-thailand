@@ -138,3 +138,9 @@ nungkai.com##+js(set-attr, body, oncontextmenu, '')
 
 ! subthai.tv
 subthai.tv##+js(nano-sib, กดเพื่อดูหนัง, *)
+
+! Redirect / Scam
+||noslox.pro^$all
+||ffpce.com^$all
+||nresystems.com^$all
+||viieuvkf.com^$all
